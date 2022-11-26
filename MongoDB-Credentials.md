@@ -1,2 +1,3 @@
-Username: E-commerce-Admin
-Password: 3kG9JA6IHy5PtMlN
+Username: Admin
+
+Password: hkfOSs0Ok5gMUjpU
